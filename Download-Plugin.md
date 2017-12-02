@@ -1,0 +1,1 @@
+https://github.com/Nukkit-coders/mob-plugin/releases
