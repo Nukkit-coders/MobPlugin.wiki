@@ -5,7 +5,7 @@
     usage: "/mob spawn <mob_name> <opt:player_name>"
     permission: mob-plugin.command
   # /mob removeall:
-    description: Remove all mobs
+    description: Remove all living mobs
     aliases: ["removeall"]
     usage: "/mob removeall"
     permission: mob-plugin.command
