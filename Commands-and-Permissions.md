@@ -1,13 +1,18 @@
 ### Commands:
-  # spawn:
-    description: Spawn a simple mob to the player, that is using this command
+  # /mob spawn:
+    description: Spawn a mob
     aliases: ["mob"]
-    usage: "/mob spawn <mob_name>"
+    usage: "/mob spawn <mob_name> <opt:player_name>"
     permission: mob-plugin.command
-  # removemobs:
-    description: Remove all living mobs
+  # /mob removeall:
+    description: Remove all mobs
     aliases: ["removeall"]
     usage: "/mob removeall"
+    permission: mob-plugin.command
+  # /mob removeitems:
+    description: Remove all items from ground
+    aliases: ["removeitems"]
+    usage: "/mob removeitems"
     permission: mob-plugin.command
 
 ### Permissions:
