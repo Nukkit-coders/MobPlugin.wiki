@@ -1,1 +1,2 @@
-https://github.com/Nukkit-coders/mob-plugin/releases
+## Download
+https://github.com/Nukkit-coders/MobPlugin/releases/tag/last
