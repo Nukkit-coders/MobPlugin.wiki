@@ -3,21 +3,18 @@ Development: **[kniffo80](https://github.com/kniffo80)**
              **[matt404](https://github.com/matt404)**
              **[augesrob](https://github.com/augesrob)**
              **[PetteriM1](https://github.com/PetteriM1)**
+             **[PikyCZ](https://github.com/PikyCZ)**
              **[zzz1999](https://github.com/zzz1999)**
 
-MobPlugin is a plugin that implements the mob entities for MCPE including movement, aggression etc.
+MobPlugin is a plugin that implements the mob and animal entities for MCPE including movement, aggression etc.
 
 ## Notice
-This plug-in is in development. Therefore, It is possible to function abnormally.
+This plugin is in development. Therefore, It is possible to function abnormally.
 
-[![Nukkit.io](https://img.shields.io/badge/Nukkit%20MobPlugin-Download-yellow.svg)](https://forums.nukkit.io/resources/mobplugin.155/)
-[![Discord](https://discordapp.com/api/guilds/386601650963349504/widget.png)](https://discord.gg/rBew6kc)
-
-# Credits
-Credits go to Team-SW! They have a nice plugin already made.
+[![NukkitX.com](https://img.shields.io/badge/MobPlugin-Download-brightgreen.svg)](https://nukkitx.com/resources/mobplugin.3/)
 
 # Plugin Example configuration
-Place this plugin jar file to your Nukkit's home directory "${NUKKIT_HOME}/plugin".
+Place this plugin jar file to your Nukkit's home directory "${NUKKIT_HOME}/plugins".
 
 #### Example:
   /usr/share/nukkit/plugins/MobPlugin.jar
@@ -28,26 +25,29 @@ Place this plugin jar file to your Nukkit's home directory "${NUKKIT_HOME}/plugi
 
 Make Sure to include all mobs. Previous builds had few missing.
 
-The following configuration sets mobs AI enabled and the auto spawn task will be triggered all 300 ticks.
-It's configured to spawn only wolfes:
+The following configuration sets mobs AI enabled and the auto spawn task will be triggered every 300 ticks (15 seconds, 20 ticks = 1 second).
+It's configured to spawn only cows:
 
 #### Recommended Settings: 
-Change the 0 to 1 and nothing higher.
-0 = Disabled
-1 = allow them to spawn
+This is example and may be outdated.
+
+0 = Disabled,
+1 = Allow them to spawn,
+2 = Spawn much this type entities,
+More than 2 = Spawn too much this type entities
 
 ```yaml
 entities:
   mob-ai: true
   auto-spawn-tick: 300
-  worlds-spawn-disabled: 
+  worlds-spawn-disabled: "exampleworld1,exampleworld2,exampleworld3"
 
 max-spawns:
   bat: 0
   blaze: 0
   cave-spider: 0
   chicken: 0
-  cow: 0
+  cow: 1
   creeper: 0
   donkey: 0
   enderman: 0
@@ -68,7 +68,7 @@ max-spawns:
   spider: 0
   squid: 0
   witch: 0
-  wolf: 1
+  wolf: 0
   zombie: 0
   zombie-horse: 0
   zombie-villager: 0
