@@ -5,16 +5,18 @@ Development: **[kniffo80](https://github.com/kniffo80)**
              **[PetteriM1](https://github.com/PetteriM1)**
              **[PikyCZ](https://github.com/PikyCZ)**
              **[zzz1999](https://github.com/zzz1999)**
+             **[Sergey Dertan](https://github.com/SergeyDertan)**
 
-MobPlugin is a plugin that implements the mob and animal entities for MCPE including movement, aggression etc.
+MobPlugin is a plugin that implements mobs and animals for NukkitX servers including movement, aggression, spawners etc.
 
 ## Notice
-This plugin is in development. Therefore, It is possible to function abnormally.
+This plugin is in development. Therefore, It is possible to function abnormally. Please report bugs on issues page.
 
 [![NukkitX.com](https://img.shields.io/badge/MobPlugin-Download-brightgreen.svg)](https://nukkitx.com/resources/mobplugin.3/)
+[![CircleCI builds](https://img.shields.io/circleci/project/github/Nukkit-coders/MobPlugin.svg)](https://circleci.com/gh/Nukkit-coders/MobPlugin)
 
 # Plugin Example configuration
-Place this plugin jar file to your Nukkit's home directory "${NUKKIT_HOME}/plugins".
+Place this plugin jar file to your Nukkit's plugins directory "${NUKKIT_HOME}/plugins".
 
 #### Example:
   /usr/share/nukkit/plugins/MobPlugin.jar
@@ -29,13 +31,14 @@ The following configuration sets mobs AI enabled and the auto spawn task will be
 It's configured to spawn only cows:
 
 #### Recommended Settings: 
-This is example and may be outdated.
+This is an example and may be outdated.
 
-0 = Disabled,
-1 = Allow them to spawn,
-2 = Spawn much this type entities,
+0 = Disabled
+1 = Allow them to spawn
+2 = Spawn much this type entities
 More than 2 = Spawn too much this type entities
 
+Values are same type entities per chunk.
 ```yaml
 entities:
   mob-ai: true
