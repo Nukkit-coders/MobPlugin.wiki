@@ -2,7 +2,7 @@
   # /mob spawn:
     description: Spawn entity
     aliases: ["mob"]
-    usage: "/mob spawn <mob_name> [opt:player_name]"
+    usage: "/mob spawn <entity> [opt:player]"
     permission: mobplugin.command
   # /mob removeall:
     description: Remove all living mobs and animals
@@ -15,7 +15,9 @@
     usage: "/mob removeitems"
     permission: mobplugin.command
 
+NOTICE: Entity names are case sensitive! There is no _ in entity names. Example: Pig or PolarBear
+
 ### Permissions:
   # mobplugin.command:
     description: "Permission to use all MobPlugin commands"
-    default: OP
+    default: op
