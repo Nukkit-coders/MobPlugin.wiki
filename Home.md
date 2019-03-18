@@ -1,4 +1,4 @@
-# Mob Plugin
+# NukkitX MobPlugin
 Development: **[kniffo80](https://github.com/kniffo80)**
              **[matt404](https://github.com/matt404)**
              **[augesrob](https://github.com/augesrob)**
@@ -12,5 +12,5 @@ MobPlugin is a plugin that implements mobs and animals for NukkitX servers inclu
 ## Notice
 This plugin is in development. Therefore, It is possible to function abnormally. Please report bugs on issues page.
 
-[![NukkitX.com](https://img.shields.io/badge/MobPlugin-Download-brightgreen.svg)](https://nukkitx.com/resources/mobplugin.3/)
+[![NukkitX.com](https://img.shields.io/badge/MobPlugin-Download-brightgreen.svg)](https://nukkitx.com/resources/mob-plugin.3/)
 [![CircleCI builds](https://img.shields.io/circleci/project/github/Nukkit-coders/MobPlugin.svg)](https://circleci.com/gh/Nukkit-coders/MobPlugin)
