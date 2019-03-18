@@ -41,7 +41,6 @@ More than 2 = Spawn too much this type entities
 Values are same type entities per chunk.
 ```yaml
 entities:
-  mob-ai: true
   auto-spawn-tick: 300
   worlds-spawn-disabled: "exampleworld1,exampleworld2,exampleworld3"
 
